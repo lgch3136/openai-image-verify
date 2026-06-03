@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Image Verify</title>
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  width: 340px; min-height: 240px;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #1a1b2e; color: #e2e8f0; overflow: hidden;
+}
+.container { padding: 20px; display: flex; flex-direction: column; gap: 16px; }
+.header { display: flex; align-items: center; gap: 12px; }
+.header-icon { font-size: 28px; }
+.header-text h1 { font-size: 16px; font-weight: 600; color: #c4b5fd; }
+.header-text p { font-size: 11px; color: #64748b; margin-top: 2px; }
+.divider { height: 1px; background: #2d2e4a; border: none; }
+.steps { display: flex; flex-direction: column; gap: 10px; }
+.step {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 10px; background: rgba(255,255,255,0.03);
+  border-radius: 10px; border: 1px solid #2d2e4a;
+}
+.step-num {
+  width: 24px; height: 24px; min-width: 24px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-size: 12px; font-weight: 600; color: #fff;
+}
+.step-content h3 { font-size: 13px; font-weight: 500; color: #e2e8f0; }
+.step-content p { font-size: 11px; color: #64748b; margin-top: 2px; line-height: 1.4; }
+.open-btn {
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  width: 100%; padding: 12px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff; border: none; border-radius: 10px;
+  font-size: 14px; font-weight: 500; cursor: pointer;
+  transition: all 0.2s; box-shadow: 0 2px 12px rgba(99,102,241,0.3);
+}
+.open-btn:hover {
+  background: linear-gradient(135deg, #818cf8, #a78bfa);
+  box-shadow: 0 4px 20px rgba(99,102,241,0.4);
+  transform: translateY(-1px);
+}
+.footer { font-size: 10px; color: #475569; text-align: center; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div class="header-icon">🔍</div>
+    <div class="header-text">
+      <h1 data-i18n="popupTitle">AI Image Verify</h1>
+      <p data-i18n="popupSubtitle">检测图片是否为 AI 生成 · v1.0</p>
+    </div>
+  </div>
+  <hr class="divider">
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <h3 data-i18n="popupStep1Title">右键网页任意图片</h3>
+        <p data-i18n="popupStep1Desc">选择「检测 AI 生成」</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <h3 data-i18n="popupStep2Title">独立弹窗显示</h3>
+        <p data-i18n="popupStep2Desc">自动获取图片，显示预览</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <h3 data-i18n="popupStep3Title">点击检测 → 自动填入</h3>
+        <p data-i18n="popupStep3Desc">图片自动填入检测页，只需过验证码</p>
+      </div>
+    </div>
+  </div>
+  <button class="open-btn" id="openVerify"><span>🌐</span> <span data-i18n="popupOpenBtn">打开 AI Verify 页面</span></button>
+  <div class="footer" data-i18n="popupFooter">支持 OpenAI Verify 和腾讯朱雀检测</div>
+</div>
+<script>
+// i18n
+document.querySelectorAll('[data-i18n]').forEach(el => {
+  const msg = chrome.i18n.getMessage(el.dataset.i18n);
+  if (msg) el.textContent = msg;
+});
+document.getElementById('openVerify').addEventListener('click', () => {
+  chrome.tabs.create({ url: 'https://openai.com/zh-Hans-CN/research/verify/', active: true });
+  window.close();
+});
+</script>
+</body>
+</html>

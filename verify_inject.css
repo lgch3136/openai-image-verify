@@ -1,0 +1,13 @@
+/* ── OpenAI Image Verify - Inject Page Styles ────────────── */
+#oiv-banner,
+#oiv-banner * {
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#oiv-banner {
+  font-family: system-ui, -apple-system, "PingFang SC", sans-serif !important;
+}
+#oiv-banner button:hover {
+  background: rgba(255,255,255,0.2) !important;
+}

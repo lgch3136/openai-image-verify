@@ -1,0 +1,36 @@
+{
+  "extName": { "message": "AI 图片检测 - 检测 AI 生成图片", "description": "Extension name" },
+  "extDesc": { "message": "右键任意图片，一键检测是否为 AI 生成。支持 OpenAI Verify 和腾讯朱雀 AI 检测。", "description": "Extension description" },
+  "ctxMenuTitle": { "message": "检测 AI 生成 (AI Verify)", "description": "Context menu item" },
+
+  "btnDetect": { "message": "检测 AI 生成", "description": "Detect button" },
+  "btnReload": { "message": "刷新", "description": "Reload button tooltip" },
+  "btnOpenTab": { "message": "新标签打开", "description": "Open in new tab" },
+  "btnClose": { "message": "关闭", "description": "Close button" },
+
+  "tabOpenAI": { "message": "OpenAI Verify", "description": "OpenAI tab name" },
+  "tabTencent": { "message": "腾讯朱雀检测", "description": "Tencent tab name" },
+
+  "phClickOrDrop": { "message": "点击选图\n或拖入图片", "description": "Image placeholder" },
+  "statusLoading": { "message": "加载中...", "description": "Loading status" },
+  "statusLoadingImage": { "message": "加载图片中...", "description": "Loading image" },
+  "statusReady": { "message": "就绪，点击「检测 AI 生成」注入图片", "description": "Ready status" },
+  "statusInjecting": { "message": "注入中...", "description": "Injecting status" },
+  "statusInjected": { "message": "已注入%ENGINENAME%！完成验证码后检测", "description": "Injected status" },
+  "statusNotReady": { "message": "页面未就绪，请稍候", "description": "Not ready" },
+  "statusSelectImage": { "message": "请选图", "description": "Select image prompt" },
+  "statusFrameError": { "message": "无法获取 tab id", "description": "Frame error" },
+  "statusHelperFail": { "message": "helper 注入失败，点击检测时重试", "description": "Helper fail" },
+  "statusDetectHint": { "message": "点击「检测 AI 生成」注入图片", "description": "Detect hint" },
+
+  "popupTitle": { "message": "AI 图片检测", "description": "Popup title" },
+  "popupSubtitle": { "message": "检测图片是否为 AI 生成 · v1.0", "description": "Popup subtitle" },
+  "popupStep1Title": { "message": "右键网页任意图片", "description": "Step 1" },
+  "popupStep1Desc": { "message": "选择「检测 AI 生成」", "description": "Step 1 desc" },
+  "popupStep2Title": { "message": "独立弹窗显示", "description": "Step 2" },
+  "popupStep2Desc": { "message": "自动获取图片，显示预览", "description": "Step 2 desc" },
+  "popupStep3Title": { "message": "点击检测 → 自动填入", "description": "Step 3" },
+  "popupStep3Desc": { "message": "图片自动填入检测页，只需过验证码", "description": "Step 3 desc" },
+  "popupOpenBtn": { "message": "打开 AI Verify 页面", "description": "Open button" },
+  "popupFooter": { "message": "支持 OpenAI Verify 和腾讯朱雀检测", "description": "Footer" }
+}

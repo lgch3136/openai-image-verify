@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私权政策 - AI Image Verify</title>
+<style>
+  body { max-width: 720px; margin: 40px auto; padding: 0 20px; font: 16px/1.7 system-ui, sans-serif; color: #1a1a1a; }
+  h1 { font-size: 1.8em; margin-bottom: 0.2em; }
+  h2 { font-size: 1.3em; margin-top: 2em; border-bottom: 1px solid #ddd; padding-bottom: 0.3em; }
+  p, li { color: #333; }
+  ul { padding-left: 1.5em; }
+  .updated { color: #666; font-size: 0.9em; }
+</style>
+</head>
+<body>
+
+<h1>隐私权政策</h1>
+<p class="updated">最后更新：2026 年 6 月 3 日</p>
+
+<p>「AI Image Verify」（以下简称"本扩展"）尊重并保护用户隐私。本政策说明本扩展如何处理用户数据。</p>
+
+<h2>一、数据收集</h2>
+<p><strong>本扩展不会收集、存储或传输任何用户个人信息。</strong></p>
+<ul>
+  <li>不收集浏览历史、书签、Cookie 或账号信息。</li>
+  <li>不向任何服务器发送用户数据。</li>
+  <li>不使用分析工具、广告追踪或指纹识别。</li>
+</ul>
+
+<h2>二、数据使用</h2>
+<p>本扩展仅在用户主动触发以下功能时，在本地处理数据：</p>
+<ul>
+  <li><strong>右键菜单</strong>：获取用户右键点击的图片 URL，仅在当前会话中使用，不持久化保存。</li>
+  <li><strong>session 存储</strong>：通过 <code>chrome.storage.session</code> 暂存图片 URL，浏览器关闭后自动清除。</li>
+  <li><strong>网络请求</strong>：本扩展会请求用户指定的图片源地址以获取图片数据，以及访问 OpenAI / 腾讯朱雀等 AI 检测平台以完成图片真实性验证。这些请求均在用户明确操作后发起。</li>
+</ul>
+
+<h2>三、权限说明</h2>
+<ul>
+  <li><strong>contextMenus</strong>：用于创建右键菜单，方便用户快速启动验证。</li>
+  <li><strong>storage</strong>：用于存储用户设置偏好，数据保存在本地浏览器中。</li>
+  <li><strong>declarativeNetRequest</strong>：用于移除特定网站的 X-Frame-Options 和 CSP 响应头，以便在弹窗中嵌入验证页面。</li>
+  <li><strong>scripting</strong>：用于在验证页面中注入脚本以自动上传图片。</li>
+  <li><strong>webNavigation</strong>：用于监听页面加载状态，确保脚本注入时机正确。</li>
+</ul>
+
+<h2>四、第三方服务</h2>
+<p>本扩展会将用户选择的图片发送至以下第三方服务进行 AI 检测（仅在用户主动操作时）：</p>
+<ul>
+  <li><a href="https://openai.com" target="_blank">OpenAI</a></li>
+  <li><a href="https://matrix.tencent.com" target="_blank">腾讯朱雀 AI 检测</a></li>
+</ul>
+<p>这些第三方服务有各自的隐私政策，本扩展无法控制其数据处理行为。</p>
+
+<h2>五、儿童隐私</h2>
+<p>本扩展不面向 13 岁以下儿童，也不会故意收集儿童的个人信息。</p>
+
+<h2>六、政策变更</h2>
+<p>如本政策发生重大变更，将在扩展更新说明中通知用户。继续使用本扩展即表示您接受更新后的政策。</p>
+
+<h2>七、联系方式</h2>
+<p>如对本隐私政策有任何疑问，请通过以下方式联系我们：</p>
+<p>GitHub: <a href="https://github.com/lgch3136/openai-image-verify" target="_blank">openai-image-verify</a></p>
+
+</body>
+</html>

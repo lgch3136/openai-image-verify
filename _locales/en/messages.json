@@ -1,0 +1,36 @@
+{
+  "extName": { "message": "AI Image Verify - Detect AI-Generated Images", "description": "Extension name" },
+  "extDesc": { "message": "Right-click any image to detect if it's AI-generated. Supports OpenAI Verify and Tencent ZhuQue AI Detection.", "description": "Extension description" },
+  "ctxMenuTitle": { "message": "Detect AI Generated (AI Verify)", "description": "Context menu item" },
+
+  "btnDetect": { "message": "Detect AI Generated", "description": "Detect button" },
+  "btnReload": { "message": "Reload", "description": "Reload button tooltip" },
+  "btnOpenTab": { "message": "Open in Tab", "description": "Open in new tab" },
+  "btnClose": { "message": "Close", "description": "Close button" },
+
+  "tabOpenAI": { "message": "OpenAI Verify", "description": "OpenAI tab name" },
+  "tabTencent": { "message": "Tencent ZhuQue", "description": "Tencent tab name" },
+
+  "phClickOrDrop": { "message": "Click to select\nor drop image here", "description": "Image placeholder" },
+  "statusLoading": { "message": "Loading...", "description": "Loading status" },
+  "statusLoadingImage": { "message": "Loading image...", "description": "Loading image" },
+  "statusReady": { "message": "Ready! Click \"Detect AI Generated\" to inject image", "description": "Ready status" },
+  "statusInjecting": { "message": "Injecting...", "description": "Injecting status" },
+  "statusInjected": { "message": "Injected into %ENGINENAME%! Complete captcha then detect.", "description": "Injected status, %ENGINENAME% is replaced at runtime" },
+  "statusNotReady": { "message": "Page not ready, please wait...", "description": "Not ready" },
+  "statusSelectImage": { "message": "Please select an image", "description": "Select image prompt" },
+  "statusFrameError": { "message": "Unable to get tab ID", "description": "Frame error" },
+  "statusHelperFail": { "message": "Helper injection failed, retry on click", "description": "Helper fail" },
+  "statusDetectHint": { "message": "Click \"Detect AI Generated\" to inject image", "description": "Detect hint" },
+
+  "popupTitle": { "message": "AI Image Verify", "description": "Popup title" },
+  "popupSubtitle": { "message": "Detect AI-generated images · v1.0", "description": "Popup subtitle" },
+  "popupStep1Title": { "message": "Right-click any image", "description": "Step 1" },
+  "popupStep1Desc": { "message": "Select \"Detect AI Generated\"", "description": "Step 1 desc" },
+  "popupStep2Title": { "message": "Popup window appears", "description": "Step 2" },
+  "popupStep2Desc": { "message": "Image auto-loaded for preview", "description": "Step 2 desc" },
+  "popupStep3Title": { "message": "Click detect → auto inject", "description": "Step 3" },
+  "popupStep3Desc": { "message": "Image auto-filled into detection page, just complete captcha", "description": "Step 3 desc" },
+  "popupOpenBtn": { "message": "Open AI Verify Page", "description": "Open button" },
+  "popupFooter": { "message": "Supports OpenAI Verify & Tencent ZhuQue", "description": "Footer" }
+}
